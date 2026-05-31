@@ -1,0 +1,6 @@
+# Uncompressed S-value tables are committed as .txt.gz instead (see README)
+/MOBY_*_S-values.txt
+
+# macOS / scratch
+.DS_Store
+*.tmp

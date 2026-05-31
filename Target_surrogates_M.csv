@@ -1,0 +1,47 @@
+MIRDcalc Target Region,Short Name,MOBY Surrogate(s),Combine Mode,Mass Scale Factor (M),Notes
+Gallbladder wall,GB-wall,Gall_bladder_wall,scale,1.000000,Direct mapping
+Heart wall,Ht-wall,Heart_wall,scale,1.000000,Direct mapping
+Liver,Liver,Liver,scale,1.000000,Direct mapping
+Pancreas,Pancreas,Pancreas,scale,1.000000,Direct mapping
+Spleen,Spleen,Spleen,scale,1.000000,Direct mapping
+Thyroid,Thyroid,Thyroid,scale,1.000000,Direct mapping
+Prostate,Prostate,Prostate,scale,1.000000,Direct mapping; male only
+Testes,Testes,Testes,scale,1.000000,Direct mapping; male only
+Kidneys,Kidneys,Kidney_left; Kidney_right,sum,1.000000,Sum of left and right kidney
+Red marrow,R-marrow,Red_marrow,scale,1.000000,Direct mapping
+Adipose tissue,Adipose,RST,scale,0.333333,1/3 of RST by convention
+Muscle,Muscle,RST,scale,0.666667,2/3 of RST by convention
+Breast tissue,Breast,RST,scale,0.001422,Mass-scaled from RST using ICRP 145 Breast/RST ratio
+Skin,Skin,RST,scale,0.190504,Mass-scaled from RST using ICRP 145 Skin/RST ratio
+Adrenals,Adrenals,Kidney_left; Kidney_right,sum,0.041138,Anatomically adjacent; mass-scaled using ICRP 145 Adrenals/Kidneys ratio
+Brain,Brain,Brain,scale,0.999590,Brain mass reduced by pituitary mass
+Pituitary gland,P-gland,Brain,scale,0.000410,Sub-region of brain; mass from ICRP 145 Pituitary/Brain ratio
+Bone endosteal cells,Endost-BS,Red_marrow; Yellow_marrow,sum,0.030688,50-μm layer on trabecular surfaces; SAF ≈ bone marrow average
+Bronchial basal cells,Bronch-bas,BB1; BB,sum,1.000000,Thin cell layer in bronchial wall; SAF ≈ whole-wall SAF
+Bronchial secretory cells,Bronch-sec,BB1; BB,sum,1.000000,Thin cell layer in bronchial wall; SAF ≈ whole-wall SAF
+Bronchiolar secretory cells,Bchiol-sec,Lung_AI_left; Lung_AI_right,sum,1.000000,Thin cell layer in bronchiolar wall; SAF ≈ AI SAF
+Lungs (AI),AI,Lung_AI_left; Lung_AI_right,sum,1.000000,Sum of left and right AI
+Lung - ICRP133,Lung,Lung_AI_left; Lung_AI_right; BB,sum,1.000000,Sum of AI + BB (ICRP 133 definition)
+Colon - ICRP133,Colon,Large_intestine_wall,scale,1.000000,Total colon wall = large intestine wall
+Colon - left,LC-stem,Large_intestine_wall,scale,0.405405,Left colon fraction of total colon wall
+Colon - rectosigmoid,RS-stem,Large_intestine_wall,scale,0.189190,Rectosigmoid fraction of total colon wall
+Colon - right,RC-stem,Large_intestine_wall,scale,0.405405,Right colon fraction of total colon wall
+Esophagus,Oesophagus,Trachea,scale,4.998553,Mass-scaled from Trachea using ICRP 145 Esophagus/Trachea ratio
+ET1 airway basal cells,ET1-bas,Trachea,scale,1.102953,Mass-scaled from Trachea using ICRP 145 ET1/Trachea ratio
+ET2 airway basal cells,ET2-bas,Trachea,scale,2.854496,Mass-scaled from Trachea using ICRP 145 ET2/Trachea ratio
+Extrathoracic region - ICRP133,ET,Trachea,scale,4.957449,Total ET region uses Trachea surrogate
+Small intestine,SI-stem,Small_intestine_wall,scale,1.000000,Uses small intestine wall directly
+Stomach,St-stem,Stomach_wall,scale,1.000000,Uses stomach wall directly
+Eye lens,Eye-lens,Lymphatic_nodes_head,scale,0.082759,Mass-scaled from head LN using ICRP 145 Eye lens/Head LN ratio
+Lymph nodes - extrathoracic,LN-ET,Lymphatic_nodes_head,scale,2.894555,Mass-scaled from head LN using ICRP 145 ET LN/Head LN ratio
+Lymph nodes - systemic,LN-Sys,Systemic_lymph_nodes,scale,1.000000,Direct mapping
+Lymph nodes - thoracic,LN-Th,Lymphatic_nodes_thoracic,scale,1.000000,Direct mapping
+Lymphatic nodes - ICRP133,LN,Lymphatic_nodes_head; Lymphatic_nodes_thoracic; Systemic_lymph_nodes,sum,1.000000,Sum of head + thoracic + systemic LN
+Oral mucosa,O-mucosa,Lymphatic_nodes_head,scale,0.023956,Mass-scaled from head LN using ICRP 145 Oral mucosa/Head LN ratio
+Salivary glands,S-glands,Lymphatic_nodes_head,scale,15.987296,Mass-scaled from head LN using ICRP 145 Salivary glands/Head LN ratio
+Tongue,Tongue,Lymphatic_nodes_head,scale,13.710526,Mass-scaled from head LN using ICRP 145 Tongue/Head LN ratio
+Tonsils,Tonsils,Lymphatic_nodes_head,scale,0.564247,Mass-scaled from head LN using ICRP 145 Tonsils/Head LN ratio
+Thymus,Thymus,BB1,scale,8.101626,Mass-scaled from BB1 using ICRP 145 Thymus/BB1 ratio
+Ureters,Ureters,Kidney_left; Kidney_right; Urinary_bladder_wall,sum,0.035039,Distributed between kidneys and bladder
+Urinary bladder wall,UB-wall,Urinary_bladder_wall,scale,1.000000,Direct mapping
+Whole body,Whole-body,Whole_body,scale,1.000000,From original processor Whole_body target

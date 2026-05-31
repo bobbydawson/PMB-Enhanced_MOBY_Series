@@ -1,0 +1,77 @@
+MIRDcalc Source Region,Short Name,MOBY Surrogate(s)
+Adipose tissue,Adipose,RST
+Adrenals,Adrenals,Kidney_left (0.5171); Kidney_right (0.4829)
+Alveolar-interstitial,AI,Lung_AI_left (0.4157); Lung_AI_right (0.5843)
+Blood,Blood,Blood
+Bone - cortical surface,C-bone-S,Cortical_bone
+Bone - cortical volume,C-bone-V,Cortical_bone
+Bone - trabecular surface,T-bone-S,Trabecular_bone
+Bone - trabecular volume,T-bone-V,Trabecular_bone
+Bone marrow - red,R-marrow,Red_marrow
+Bone marrow - yellow,Y-marrow,Yellow_marrow
+Brain,Brain,Brain
+Breast tissue,Breast,RST
+Bronchial bound region,Bronchi-b,BB1 (0.0443); BB (0.9557)
+Bronchial sequestered region,Bronchi-q,BB1 (0.0443); BB (0.9557)
+Bronchial surface,Bronchi,BB1 (0.0443); BB (0.9557)
+Bronchiolar bound region,Brchiole-b,Lung_AI_left (0.4157); Lung_AI_right (0.5843)
+Bronchiolar sequestered region,Brchiole-q,Lung_AI_left (0.4157); Lung_AI_right (0.5843)
+Bronchiolar surface,Brchiole,Lung_AI_left (0.4157); Lung_AI_right (0.5843)
+Cartilage,Cartilage,Blood_in_large_vessels
+Colon content - left,LC-cont,Large_intestine_contents
+Colon content - rectosigmoid,RS-cont,Large_intestine_contents
+Colon content - right,RC-cont,Large_intestine_contents
+Colon mucosa - left,LC-mucosa,Large_intestine_wall
+Colon mucosa - rectosigmoid,RS-mucosa,Large_intestine_wall
+Colon mucosa - right,RC-mucosa,Large_intestine_wall
+Colon wall - left,LC-wall,Large_intestine_wall
+Colon wall - rectosigmoid,RS-wall,Large_intestine_wall
+Colon wall - right,RC-wall,Large_intestine_wall
+Esophagus - fast,Oesophag-f,Trachea
+Esophagus - slow,Oesophag-s,Trachea
+Esophagus wall,Oesophag-w,Trachea
+ET1 airway surface,ET1-sur,Trachea
+ET1 airway wall,ET1-wall,Trachea
+ET2 airway bound region,ET2-bnd,Trachea
+ET2 airway sequestered region,ET2-seq,Trachea
+ET2 airway surface,ET2-sur,Trachea
+ET2 airway wall,ET2-wall,Trachea
+Eye lens,Eye-lens,Lymphatic_nodes_head
+Gallbladder content,GB-cont,Gall_bladder_contents
+Gallbladder wall,GB-wall,Gall_bladder_wall
+Heart content,Ht-cont,Heart_contents
+Heart wall,Ht-wall,Heart_wall
+Kidneys,Kidneys,Kidney_left (0.5171); Kidney_right (0.4829)
+Liver,Liver,Liver
+Lungs,Lungs,Lung_AI_left (0.4012); Lung_AI_right (0.5640); BB (0.0348)
+Lymph nodes - extrathoracic,LN-ET,Lymphatic_nodes_head
+Lymph nodes - systemic,LN-Sys,Systemic_lymph_nodes
+Lymph nodes - thoracic,LN-Th,Lymphatic_nodes_thoracic
+Major blood vessels,Vessels,Blood_in_large_vessels
+Muscle,Muscle,Muscle
+Oral cavity,O-cavity,Lymphatic_nodes_head
+Oral mucosa,O-mucosa,Lymphatic_nodes_head
+Pancreas,Pancreas,Pancreas
+Pituitary gland,P-gland,Brain
+Prostate,Prostate,Prostate
+Respiratory tract air,RT-air,Air_inside_body
+Salivary glands,S-glands,Lymphatic_nodes_head
+Skin,Skin,RST
+Small intestine content,SI-cont,Small_intestine_contents
+Small intestine mucosa,SI-mucosa,Small_intestine_wall
+Small intestine villi,SI-villi,Small_intestine_wall
+Small intestine wall,SI-wall,Small_intestine_wall
+Spleen,Spleen,Spleen
+Stomach content,St-cont,Stomach_contents
+Stomach mucosa,St-mucosa,Stomach_wall
+Stomach wall,St-wall,Stomach_wall
+Teeth surface,Teeth-S,Lymphatic_nodes_head
+Teeth volume,Teeth-V,Lymphatic_nodes_head
+Testes,Testes,Testes
+Thymus,Thymus,BB1
+Thyroid,Thyroid,Thyroid
+Tongue,Tongue,Lymphatic_nodes_head
+Tonsils,Tonsils,Lymphatic_nodes_head
+Ureters,Ureters,Kidney_left (0.4988); Kidney_right (0.4657); Urinary_bladder_wall (0.0355)
+Urinary bladder content,UB-cont,Urinary_bladder_contents
+Urinary bladder wall,UB-wall,Urinary_bladder_wall
